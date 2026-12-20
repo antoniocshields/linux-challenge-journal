@@ -1,4 +1,4 @@
-*****Format First*****
+
 
 
 # Day 18 — Log Rotation
@@ -19,9 +19,8 @@ mkdir -p "$HOME/day18-lab"
 for path in / /day18-missing-alpha /day18-missing-beta /day18-missing-gamma; do
     curl -sS -o /dev/null "http://127.0.0.1${path}"
 done
-```terminal commands end
 
-
+```
 This creates real entries in Apache's logs without relying on pre-existing log files or compressed archives. The missing-page requests should generate HTTP 404 responses and normally produce corresponding entries in Apache's error log.
 
 ## Assessment questions
@@ -32,6 +31,8 @@ Determine where Apache stores its access and error logs.
 
 Submit: The complete paths of both active log files and their current sizes.
 
+---
+
 ### 2. Investigate error-severity events
 
 Examine Apache's error log and find entries associated with the missing-page requests generated during preparation.
@@ -40,11 +41,15 @@ Submit: The timestamp and message from two relevant entries, if present. Explain
 
 Also determine whether the Apache service's system journal contains any priority-3 (error) messages. Distinguish between messages in the system journal and entries in Apache's own error log.
 
+---
+
 ### 3. Investigate existing log rotation
 
 Examine the Apache log directory and the general system log directory.
 
 Submit: The active log files, any rotated logs, and any compressed historical logs you find. Do not assume that older compressed logs already exist; record their absence if none are present.
+
+---
 
 ### 4. Discover how rotation is scheduled
 
@@ -52,11 +57,16 @@ Determine how the server automatically runs its log-rotation process.
 
 Submit: The relevant scheduled task or timer, its location, and when it is configured to run.
 
+
+---
+
 ### 5. Understand the global configuration
 
 Inspect the system's main log-rotation configuration.
 
 Submit: The current global defaults governing rotation frequency, retention, compression, and inclusion of additional configuration files.
+
+---
 
 ### 6. Inspect Apache's rotation policy
 
@@ -66,6 +76,8 @@ Submit: The log-file pattern it manages and the configured values for rotation f
 
 Explain what each of these settings accomplishes.
 
+---
+
 ### 7. Change Apache to rotate daily
 
 Back up the existing Apache-specific rotation configuration. Modify its policy so that Apache logs rotate daily, with 30 rotated copies retained.
@@ -74,11 +86,15 @@ Preserve the existing compression and log-file creation settings.
 
 Submit: The updated configuration and the location of your backup.
 
+---
+
 ### 8. Validate the updated configuration
 
 Check the updated policy for syntax errors without actually rotating the logs.
 
 Submit: Evidence that the configuration can be parsed successfully and a brief explanation of why testing a configuration before applying it is useful.
+
+---
 
 ### 9. Generate rotated and compressed logs
 
@@ -93,6 +109,8 @@ Submit: The names of the active log files, the newest rotated logs, and at least
 
 Do not delete existing logs to make the results appear cleaner.
 
+---
+
 ### 10. Verify the rotation results
 
 Inspect the rotated files produced in Question 9.
@@ -103,6 +121,8 @@ Submit:
 - Evidence that the second batch is present in a different rotated log.
 - The name and size of a compressed historical log.
 - An explanation of how delayed compression affects which rotated file remains uncompressed immediately after rotation.
+
+---
 
 ## Practical Challenge — Review and Improve Log Management
 
@@ -119,3 +139,5 @@ Using your test server:
 7. Explain how the automatic scheduler will apply the updated policy during its next scheduled run.
 
 Submit: The before-and-after configuration, evidence of successful rotations, and a short operational report.
+
+##
