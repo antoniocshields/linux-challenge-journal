@@ -1,9 +1,9 @@
 # My Linux BITA Challenge Journal 9-14-26 to 10-15-26
 ### BITA Kernel Crew · Cohort 1 · Sept 2026
 
-# Day 18 — Log Rotation
+## Day 18 — Log Rotation
 
-## Preparation: Set up the test environment
+### Preparation: Set up the test environment
 
 These instructions assume a fresh Ubuntu server. They install Apache and the log-rotation utility, then generate actual web-server activity and missing-page errors for the assessment.
 
@@ -23,7 +23,7 @@ done
 ```
 This creates real entries in Apache's logs without relying on pre-existing log files or compressed archives. The missing-page requests should generate HTTP 404 responses and normally produce corresponding entries in Apache's error log.
 
-## Assessment questions
+---
 
 ### 1. Locate the Apache logs
 
