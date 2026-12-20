@@ -1,7 +1,7 @@
 # My Linux BITA Challenge Journal 9-14-26 to 10-15-26
 ### BITA Kernel Crew · Cohort 1 · Sept 2026
 
-## Day 10(b) — Bash Scripting & Automation
+## Day 10(b) — Scheduling Tasks
 
 ### 1. Schedule a one-time job.
 
