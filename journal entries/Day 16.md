@@ -37,8 +37,6 @@ done
 
 This creates three files in a nested directory structure, including a repetitive text file that should compress effectively.
 
-## Assessment questions
-
 ### 1. Inspect the source files
 
 Examine the contents of `~/day16-lab/source/`.
