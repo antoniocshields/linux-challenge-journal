@@ -9,8 +9,7 @@ Use your own training server. No pre-existing source archives or generated files
 
 For any downloads, use the official Nmap project website: [Nmap Download Page](https://nmap.org/download.html?utm_source=chatgpt.com). Its source-code section provides the current source archive and installation documentation.
 
-
-### Assessment questions
+---
 
 ### 1. Establish a baseline
 
