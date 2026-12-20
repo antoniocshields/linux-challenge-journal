@@ -1,8 +1,9 @@
-*****Format First*****
+# My Linux BITA Challenge Journal 9-14-26 to 10-15-26
+### BITA Kernel Crew · Cohort 1 · Sept 2026
 
-# Day 20 — Shell Scripting
+## Day 20 — Shell Scripting
 
-## Preparation: Generate the test data
+### Preparation: Generate the test data
 
 A fresh server may not have `/var/log/auth.log` or any failed-login entries. Generate a dedicated test log rather than relying on real authentication events.
 
@@ -25,12 +26,12 @@ Oct 22 17:07:17 day20-test sshd[1010]: Disconnected from authenticating user roo
 Oct 22 17:08:22 day20-test sshd[1011]: Disconnected from authenticating user root 198.51.100.25 port 41011 [preauth]
 Oct 22 17:09:51 day20-test sshd[1012]: Disconnected from authenticating user root 203.0.113.10 port 41012 [preauth]
 EOF
-```terminal commands end
 
+```
 
 The log uses reserved documentation IP addresses. All tasks below use this generated file, not real authentication records.
 
-## Assessment questions
+---
 
 ### 1. Create your first script
 
@@ -38,11 +39,15 @@ Create a Bash script named `day20-hello` that displays a short greeting and the 
 
 Submit: The script's contents and its output.
 
+---
+
 ### 2. Make the script executable
 
 Configure the script so that it can run as a program. Execute it from your current directory without relying on the shell's command-search path.
 
 Submit: Evidence that it runs and an explanation of why the current directory is not automatically searched by name.
+
+---
 
 ### 3. Identify the latest login event
 
@@ -50,11 +55,15 @@ Create a script named `attacker` that reports the source IP address associated w
 
 Submit: The script and its output.
 
+---
+
 ### 4. Add professional documentation
 
 Improve your script with a descriptive header explaining its purpose and expected input. Ensure the interpreter declaration appears in the appropriate location.
 
 Submit: The revised script.
+
+---
 
 ### 5. Rank the most frequent sources
 
@@ -64,6 +73,8 @@ Display the attempt count alongside each address.
 
 Submit: The script and results when requesting three addresses.
 
+---
+
 ### 6. Validate script arguments
 
 Test `topattack` with no argument, a word, zero, and a negative number.
@@ -71,6 +82,8 @@ Test `topattack` with no argument, a word, zero, and a negative number.
 The script should explain its expected usage instead of producing misleading results.
 
 Submit: The output from each test.
+
+---
 
 ### 7. Handle missing log files
 
@@ -80,6 +93,8 @@ Test this safely by temporarily renaming the generated lab file, then restore it
 
 Submit: The error message and evidence that the restored file works.
 
+---
+
 ### 8. Prevent accidental sourcing
 
 Configure your script to detect when someone attempts to load it into the current shell instead of executing it as a separate program.
@@ -87,6 +102,8 @@ Configure your script to detect when someone attempts to load it into the curren
 It should warn the user and leave the interactive shell usable.
 
 Submit: Evidence that the warning appears and the shell remains functional.
+
+---
 
 ### 9. Install your script system-wide
 
@@ -96,11 +113,15 @@ Run it by name from a different working directory.
 
 Submit: Its installed path and successful output.
 
+---
+
 ### 10. Automate the investigation
 
 Run your installed script to produce rankings for the top one, three, and five source addresses. Verify the results against the prepared log.
 
 Submit: All three results and a brief explanation of how the script saves work compared with repeating the investigation manually.
+
+---
 
 ## Practical Challenge — Reliable Login Report
 
@@ -109,3 +130,5 @@ Extend your script into a reusable reporting tool that accepts a positive intege
 The report must include a descriptive heading, attempt counts, and source addresses in descending order of frequency.
 
 Submit: The script, its output for three addresses, and evidence that invalid arguments and a missing log are handled safely.
+
+##
