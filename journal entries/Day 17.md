@@ -1,9 +1,9 @@
 # My Linux BITA Challenge Journal 9-14-26 to 10-15-26
 ### BITA Kernel Crew · Cohort 1 · Sept 2026
 
-# Day 17 — Build from the Source
+## Day 17 — Build from the Source
 
-## Preparation
+### Preparation
 
 Use your own training server. No pre-existing source archives or generated files are required.
 
