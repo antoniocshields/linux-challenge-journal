@@ -3,7 +3,7 @@
 
 ## Day 16 — Archiving and Compressing
 
-## Preparation: Create the test files
+### Preparation: Create the test files
 
 Before beginning the assessment, run the following setup instructions on your server. These create the practice files and directories; they do not perform any archiving or compression.
 
